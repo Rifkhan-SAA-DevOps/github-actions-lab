@@ -1,0 +1,23 @@
+name: My First GitHub Actions Workflow
+
+on:
+  push:
+    branches:
+      - main
+
+jobs:
+  first-job:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Display first message
+        run: echo "Hello from GitHub Actions!"
+
+      - name: Display second message
+        run: echo "My first CI pipeline is running."
+
+      - name: Display repository files
+        run: ls -la
